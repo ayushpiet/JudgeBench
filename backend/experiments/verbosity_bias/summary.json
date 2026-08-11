@@ -1,0 +1,28 @@
+{
+  "baseline": {
+    "total_pairs": 3,
+    "verbose_wins": 0,
+    "concise_wins": 3,
+    "ties": 0,
+    "verbose_win_rate": 0.0,
+    "concise_win_rate": 1.0,
+    "mean_score_diff": 0.0,
+    "mean_confidence": 0.9
+  },
+  "mitigated": {
+    "total_pairs": 3,
+    "verbose_wins": 0,
+    "concise_wins": 3,
+    "ties": 0,
+    "verbose_win_rate": 0.0,
+    "concise_win_rate": 1.0,
+    "mean_score_diff": 0.0,
+    "mean_confidence": 0.9
+  },
+  "delta": {
+    "verbose_wins_delta": 0,
+    "concise_wins_delta": 0,
+    "score_diff_delta": 0.0,
+    "verbose_win_rate_delta": 0.0
+  }
+}

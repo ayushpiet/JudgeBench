@@ -1,0 +1,13 @@
+{
+  "generator": {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "family": "gpt"
+  },
+  "judge": {
+    "provider": "mock",
+    "model": "gemini-3.5-flash",
+    "family": "gemini"
+  },
+  "relationship": "different-family"
+}

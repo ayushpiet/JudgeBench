@@ -1,0 +1,35 @@
+{
+  "baseline": {
+    "score_count": 10,
+    "unique_scores": [
+      8.0
+    ],
+    "mean": 8.0,
+    "std_dev": 0.0,
+    "min": 8.0,
+    "max": 8.0,
+    "is_clustered": true,
+    "distribution": {
+      "8.0": 1.0
+    }
+  },
+  "mitigated": {
+    "score_count": 10,
+    "unique_scores": [
+      8.0
+    ],
+    "mean": 8.0,
+    "std_dev": 0.0,
+    "min": 8.0,
+    "max": 8.0,
+    "is_clustered": true,
+    "distribution": {
+      "8.0": 1.0
+    }
+  },
+  "delta": {
+    "mean_delta": 0.0,
+    "std_dev_delta": 0.0,
+    "is_clustered_change": "True -> True"
+  }
+}

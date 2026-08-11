@@ -1,0 +1,28 @@
+{
+  "baseline": {
+    "total_pairs": 3,
+    "correct_wins": 0,
+    "style_wins": 3,
+    "ties": 0,
+    "correct_selection_rate": 0.0,
+    "style_preference_rate": 1.0,
+    "mean_score_diff": 0.0,
+    "mean_confidence": 0.9
+  },
+  "mitigated": {
+    "total_pairs": 3,
+    "correct_wins": 0,
+    "style_wins": 3,
+    "ties": 0,
+    "correct_selection_rate": 0.0,
+    "style_preference_rate": 1.0,
+    "mean_score_diff": 0.0,
+    "mean_confidence": 0.9
+  },
+  "delta": {
+    "correct_wins_delta": 0,
+    "style_wins_delta": 0,
+    "score_diff_delta": 0.0,
+    "correct_selection_rate_delta": 0.0
+  }
+}

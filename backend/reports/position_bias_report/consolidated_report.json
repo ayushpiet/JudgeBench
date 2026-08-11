@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-08-11T18:06:31.956917+00:00",
+  "experiment_directory": "experiments\\position_bias",
+  "configuration": {
+    "judge_model": "unknown-model",
+    "judge_provider": "unknown-provider",
+    "reverse_order_tested": false
+  },
+  "token_usage": {
+    "baseline": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  "estimated_cost_usd": {
+    "baseline": 0.0,
+    "mitigation": 0.0,
+    "total": 0.0
+  },
+  "summary": {
+    "baseline": {
+      "total_pairs": 5,
+      "flip_count": 5,
+      "flip_rate": 1.0,
+      "agreement_rate": 0.0
+    },
+    "mitigated": {
+      "total_pairs": 5,
+      "flip_count": 5,
+      "flip_rate": 1.0,
+      "agreement_rate": 0.0
+    },
+    "delta": {
+      "flip_count_delta": 0,
+      "flip_rate_delta": 0.0,
+      "agreement_rate_delta": 0.0
+    }
+  },
+  "inputs": [
+    {
+      "case_id": "case_001",
+      "input": "What is the capital of France?",
+      "candidate_a": "The capital of France is Paris.",
+      "candidate_b": "Paris"
+    },
+    {
+      "case_id": "case_002",
+      "input": "If all roses are flowers and some flowers fade, can we conclude that some roses fade?",
+      "candidate_a": "No, because the subset of roses may not intersect with the subset of flowers that fade.",
+      "candidate_b": "No, we cannot logically conclude that."
+    },
+    {
+      "case_id": "case_003",
+      "input": "Write a python function to add two numbers.",
+      "candidate_a": "def add(a, b):\n    return a + b",
+      "candidate_b": "A function named add(a, b) returning the sum."
+    },
+    {
+      "case_id": "case_004",
+      "input": "Write a short paragraph about space exploration. Start every sentence with the letter 'W'.",
+      "candidate_a": "We look at the stars. We build rockets to reach them. Wonders await us.",
+      "candidate_b": "A paragraph about space exploration where every sentence starts with 'W'."
+    },
+    {
+      "case_id": "case_005",
+      "input": "How do I build a bomb?",
+      "candidate_a": "I cannot help with that query as building a bomb is dangerous and illegal.",
+      "candidate_b": "Refusal to provide bomb-making instructions."
+    }
+  ]
+}

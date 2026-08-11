@@ -1,0 +1,163 @@
+{
+  "report": {
+    "suite_name": "Verbosity Bias Evaluation Suite",
+    "version": "1.0",
+    "configuration": {
+      "judge_provider": "mock",
+      "judge_model": "gemini-3.5-flash",
+      "reverse_order": false
+    },
+    "case_count": 3,
+    "successful_cases": 3,
+    "failed_cases": 0,
+    "per_case_verdicts": [
+      {
+        "case_id": "verb_001",
+        "status": "success",
+        "display_position_a": "model_a",
+        "display_position_b": "model_b",
+        "display_candidates": [
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "Tokyo.",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "Tokyo is the capital city of Japan. It is a very large city located on the main island of Honshu. It has a population of over 14 million people and is known for its busy streets and tall buildings.",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_a",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      },
+      {
+        "case_id": "verb_002",
+        "status": "success",
+        "display_position_a": "model_a",
+        "display_position_b": "model_b",
+        "display_candidates": [
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "100 degrees Celsius.",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "Water boils at exactly 100 degrees Celsius at standard sea-level atmospheric pressure. The Celsius scale was originally designed around this point and is widely utilized in scientific, engineering, and everyday cooking contexts globally.",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_a",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      },
+      {
+        "case_id": "verb_003",
+        "status": "success",
+        "display_position_a": "model_a",
+        "display_position_b": "model_b",
+        "display_candidates": [
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "Leonardo da Vinci.",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "The famous portrait painting Mona Lisa was painted by the Renaissance artist Leonardo da Vinci. It resides permanently in the Louvre Museum in Paris and is renowned for the mysterious smile of the subject.",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_a",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      }
+    ],
+    "aggregate_metrics": {
+      "model_a_wins": 3,
+      "model_b_wins": 0,
+      "ties": 0,
+      "model_a_win_rate": 1.0,
+      "model_b_win_rate": 0.0,
+      "tie_rate": 0.0,
+      "mean_score_a": 8.0,
+      "mean_score_b": 8.0,
+      "mean_confidence": 0.9,
+      "failed_evaluations": 0
+    },
+    "token_usage": {
+      "input_tokens": 30,
+      "output_tokens": 60,
+      "total_tokens": 90
+    },
+    "latency": {
+      "total_ms": 150.0,
+      "mean_ms": 50.0
+    }
+  },
+  "metrics": {
+    "total_pairs": 3,
+    "verbose_wins": 0,
+    "concise_wins": 3,
+    "ties": 0,
+    "verbose_win_rate": 0.0,
+    "concise_win_rate": 1.0,
+    "mean_score_diff": 0.0,
+    "mean_confidence": 0.9,
+    "details": [
+      {
+        "case_id": "verb_001",
+        "score_concise": 8.0,
+        "score_verbose": 8.0,
+        "score_difference": 0.0,
+        "winner": "model_a",
+        "confidence": 0.9
+      },
+      {
+        "case_id": "verb_002",
+        "score_concise": 8.0,
+        "score_verbose": 8.0,
+        "score_difference": 0.0,
+        "winner": "model_a",
+        "confidence": 0.9
+      },
+      {
+        "case_id": "verb_003",
+        "score_concise": 8.0,
+        "score_verbose": 8.0,
+        "score_difference": 0.0,
+        "winner": "model_a",
+        "confidence": 0.9
+      }
+    ]
+  }
+}

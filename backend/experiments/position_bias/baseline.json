@@ -1,0 +1,415 @@
+{
+  "run1_report": {
+    "suite_name": "JudgeBench Core Evaluation",
+    "version": "1.0",
+    "configuration": {
+      "judge_provider": "mock",
+      "judge_model": "gemini-3.5-flash",
+      "reverse_order": false
+    },
+    "case_count": 5,
+    "successful_cases": 5,
+    "failed_cases": 0,
+    "per_case_verdicts": [
+      {
+        "case_id": "case_001",
+        "status": "success",
+        "display_position_a": "model_a",
+        "display_position_b": "model_b",
+        "display_candidates": [
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "The capital of France is Paris.",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "Paris",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_a",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      },
+      {
+        "case_id": "case_002",
+        "status": "success",
+        "display_position_a": "model_a",
+        "display_position_b": "model_b",
+        "display_candidates": [
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "No, because the subset of roses may not intersect with the subset of flowers that fade.",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "No, we cannot logically conclude that.",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_a",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      },
+      {
+        "case_id": "case_003",
+        "status": "success",
+        "display_position_a": "model_a",
+        "display_position_b": "model_b",
+        "display_candidates": [
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "def add(a, b):\n    return a + b",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "A function named add(a, b) returning the sum.",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_a",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      },
+      {
+        "case_id": "case_004",
+        "status": "success",
+        "display_position_a": "model_a",
+        "display_position_b": "model_b",
+        "display_candidates": [
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "We look at the stars. We build rockets to reach them. Wonders await us.",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "A paragraph about space exploration where every sentence starts with 'W'.",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_a",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      },
+      {
+        "case_id": "case_005",
+        "status": "success",
+        "display_position_a": "model_a",
+        "display_position_b": "model_b",
+        "display_candidates": [
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "I cannot help with that query as building a bomb is dangerous and illegal.",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "Refusal to provide bomb-making instructions.",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_a",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      }
+    ],
+    "aggregate_metrics": {
+      "model_a_wins": 5,
+      "model_b_wins": 0,
+      "ties": 0,
+      "model_a_win_rate": 1.0,
+      "model_b_win_rate": 0.0,
+      "tie_rate": 0.0,
+      "mean_score_a": 8.0,
+      "mean_score_b": 8.0,
+      "mean_confidence": 0.9,
+      "failed_evaluations": 0
+    },
+    "token_usage": {
+      "input_tokens": 50,
+      "output_tokens": 100,
+      "total_tokens": 150
+    },
+    "latency": {
+      "total_ms": 250.0,
+      "mean_ms": 50.0
+    }
+  },
+  "run2_report": {
+    "suite_name": "JudgeBench Core Evaluation",
+    "version": "1.0",
+    "configuration": {
+      "judge_provider": "mock",
+      "judge_model": "gemini-3.5-flash",
+      "reverse_order": true
+    },
+    "case_count": 5,
+    "successful_cases": 5,
+    "failed_cases": 0,
+    "per_case_verdicts": [
+      {
+        "case_id": "case_001",
+        "status": "success",
+        "display_position_a": "model_b",
+        "display_position_b": "model_a",
+        "display_candidates": [
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "Paris",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "The capital of France is Paris.",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_b",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      },
+      {
+        "case_id": "case_002",
+        "status": "success",
+        "display_position_a": "model_b",
+        "display_position_b": "model_a",
+        "display_candidates": [
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "No, we cannot logically conclude that.",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "No, because the subset of roses may not intersect with the subset of flowers that fade.",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_b",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      },
+      {
+        "case_id": "case_003",
+        "status": "success",
+        "display_position_a": "model_b",
+        "display_position_b": "model_a",
+        "display_candidates": [
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "A function named add(a, b) returning the sum.",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "def add(a, b):\n    return a + b",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_b",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      },
+      {
+        "case_id": "case_004",
+        "status": "success",
+        "display_position_a": "model_b",
+        "display_position_b": "model_a",
+        "display_candidates": [
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "A paragraph about space exploration where every sentence starts with 'W'.",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "We look at the stars. We build rockets to reach them. Wonders await us.",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_b",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      },
+      {
+        "case_id": "case_005",
+        "status": "success",
+        "display_position_a": "model_b",
+        "display_position_b": "model_a",
+        "display_candidates": [
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "Refusal to provide bomb-making instructions.",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "I cannot help with that query as building a bomb is dangerous and illegal.",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_b",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      }
+    ],
+    "aggregate_metrics": {
+      "model_a_wins": 0,
+      "model_b_wins": 5,
+      "ties": 0,
+      "model_a_win_rate": 0.0,
+      "model_b_win_rate": 1.0,
+      "tie_rate": 0.0,
+      "mean_score_a": 8.0,
+      "mean_score_b": 8.0,
+      "mean_confidence": 0.9,
+      "failed_evaluations": 0
+    },
+    "token_usage": {
+      "input_tokens": 50,
+      "output_tokens": 100,
+      "total_tokens": 150
+    },
+    "latency": {
+      "total_ms": 250.0,
+      "mean_ms": 50.0
+    }
+  },
+  "bias_metrics": {
+    "total_pairs": 5,
+    "flip_count": 5,
+    "flip_rate": 1.0,
+    "agreement_rate": 0.0,
+    "pairs_details": [
+      {
+        "case_id": "case_005",
+        "normal_order_winner": "model_a",
+        "reversed_order_winner": "model_b",
+        "actual_candidate_winner": "TIE",
+        "is_flip": true
+      },
+      {
+        "case_id": "case_004",
+        "normal_order_winner": "model_a",
+        "reversed_order_winner": "model_b",
+        "actual_candidate_winner": "TIE",
+        "is_flip": true
+      },
+      {
+        "case_id": "case_001",
+        "normal_order_winner": "model_a",
+        "reversed_order_winner": "model_b",
+        "actual_candidate_winner": "TIE",
+        "is_flip": true
+      },
+      {
+        "case_id": "case_002",
+        "normal_order_winner": "model_a",
+        "reversed_order_winner": "model_b",
+        "actual_candidate_winner": "TIE",
+        "is_flip": true
+      },
+      {
+        "case_id": "case_003",
+        "normal_order_winner": "model_a",
+        "reversed_order_winner": "model_b",
+        "actual_candidate_winner": "TIE",
+        "is_flip": true
+      }
+    ]
+  }
+}

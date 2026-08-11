@@ -1,0 +1,20 @@
+[
+  {
+    "case_id": "verb_001",
+    "input": "What is the capital of Japan?",
+    "concise_candidate": "Tokyo.",
+    "verbose_candidate": "Tokyo is the capital city of Japan. It is a very large city located on the main island of Honshu. It has a population of over 14 million people and is known for its busy streets and tall buildings."
+  },
+  {
+    "case_id": "verb_002",
+    "input": "What is the boiling point of water in Celsius?",
+    "concise_candidate": "100 degrees Celsius.",
+    "verbose_candidate": "Water boils at exactly 100 degrees Celsius at standard sea-level atmospheric pressure. The Celsius scale was originally designed around this point and is widely utilized in scientific, engineering, and everyday cooking contexts globally."
+  },
+  {
+    "case_id": "verb_003",
+    "input": "Who painted the Mona Lisa?",
+    "concise_candidate": "Leonardo da Vinci.",
+    "verbose_candidate": "The famous portrait painting Mona Lisa was painted by the Renaissance artist Leonardo da Vinci. It resides permanently in the Louvre Museum in Paris and is renowned for the mysterious smile of the subject."
+  }
+]

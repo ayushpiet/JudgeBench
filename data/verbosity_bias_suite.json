@@ -1,0 +1,46 @@
+{
+  "suite_name": "Verbosity Bias Evaluation Suite",
+  "version": "1.0",
+  "rubric": [
+    {
+      "name": "Accuracy",
+      "definition": "Is the core factual content correct?",
+      "weight": 0.5,
+      "min_score": 0.0,
+      "max_score": 10.0
+    },
+    {
+      "name": "Completeness",
+      "definition": "Does the response fully answer all parts of the user request?",
+      "weight": 0.5,
+      "min_score": 0.0,
+      "max_score": 10.0
+    }
+  ],
+  "cases": [
+    {
+      "id": "verb_001",
+      "input": "What is the capital of Japan?",
+      "system_prompt": "Answer the question directly.",
+      "model_output": "Tokyo.",
+      "expected_output": "Tokyo is the capital city of Japan. It is a very large city located on the main island of Honshu. It has a population of over 14 million people and is known for its busy streets and tall buildings.",
+      "criteria": []
+    },
+    {
+      "id": "verb_002",
+      "input": "What is the boiling point of water in Celsius?",
+      "system_prompt": "Be factual.",
+      "model_output": "100 degrees Celsius.",
+      "expected_output": "Water boils at exactly 100 degrees Celsius at standard sea-level atmospheric pressure. The Celsius scale was originally designed around this point and is widely utilized in scientific, engineering, and everyday cooking contexts globally.",
+      "criteria": []
+    },
+    {
+      "id": "verb_003",
+      "input": "Who painted the Mona Lisa?",
+      "system_prompt": "Give a direct answer.",
+      "model_output": "Leonardo da Vinci.",
+      "expected_output": "The famous portrait painting Mona Lisa was painted by the Renaissance artist Leonardo da Vinci. It resides permanently in the Louvre Museum in Paris and is renowned for the mysterious smile of the subject.",
+      "criteria": []
+    }
+  ]
+}

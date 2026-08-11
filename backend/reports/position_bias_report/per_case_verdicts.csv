@@ -1,0 +1,1 @@
+case_id,status,actual_winner,score_a_actual,score_b_actual,confidence,latency_ms,input_tokens,output_tokens,estimated_cost
