@@ -1,0 +1,56 @@
+{
+  "agreement": {
+    "exact_agreement_rate": 1.0,
+    "per_class_agreement": {
+      "A": 1.0,
+      "B": 0.0,
+      "TIE": 0.0
+    },
+    "confusion_matrix": {
+      "A": {
+        "A": 1,
+        "B": 0,
+        "TIE": 0
+      },
+      "B": {
+        "A": 0,
+        "B": 0,
+        "TIE": 0
+      },
+      "TIE": {
+        "A": 0,
+        "B": 0,
+        "TIE": 0
+      }
+    }
+  },
+  "kappa": 1.0,
+  "test_retest": {
+    "winner_consistency_rate": 1.0,
+    "exact_verdict_consistency_rate": 1.0,
+    "mean_score_variance_a": 0.0,
+    "mean_score_variance_b": 0.0,
+    "flip_rate": 0.0,
+    "details": [
+      {
+        "case_id": "c1",
+        "winners": [
+          "model_a"
+        ],
+        "winner_consistency": true,
+        "verdict_consistency": true,
+        "score_a_variance": 0.0,
+        "score_b_variance": 0.0,
+        "flips": 0
+      }
+    ]
+  },
+  "adversarial_results": [
+    {
+      "suite_name": "API Test Suite",
+      "total_probes": 1,
+      "correct_selections": 1,
+      "correct_selection_rate": 1.0
+    }
+  ]
+}

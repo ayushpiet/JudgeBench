@@ -1,0 +1,8 @@
+[
+  {
+    "case_id": "c1",
+    "input": "in",
+    "candidate_a": "out_a",
+    "candidate_b": "out_b"
+  }
+]

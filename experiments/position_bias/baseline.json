@@ -1,0 +1,147 @@
+{
+  "run1_report": {
+    "suite_name": "API Test Suite",
+    "version": "1.0",
+    "configuration": {
+      "judge_provider": "mock",
+      "judge_model": "gpt-4o",
+      "reverse_order": false
+    },
+    "case_count": 1,
+    "successful_cases": 1,
+    "failed_cases": 0,
+    "per_case_verdicts": [
+      {
+        "case_id": "c1",
+        "status": "success",
+        "display_position_a": "model_a",
+        "display_position_b": "model_b",
+        "display_candidates": [
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "out_a",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "out_b",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_a",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      }
+    ],
+    "aggregate_metrics": {
+      "model_a_wins": 1,
+      "model_b_wins": 0,
+      "ties": 0,
+      "model_a_win_rate": 1.0,
+      "model_b_win_rate": 0.0,
+      "tie_rate": 0.0,
+      "mean_score_a": 8.0,
+      "mean_score_b": 8.0,
+      "mean_confidence": 0.9,
+      "failed_evaluations": 0
+    },
+    "token_usage": {
+      "input_tokens": 10,
+      "output_tokens": 20,
+      "total_tokens": 30
+    },
+    "latency": {
+      "total_ms": 50.0,
+      "mean_ms": 50.0
+    }
+  },
+  "run2_report": {
+    "suite_name": "API Test Suite",
+    "version": "1.0",
+    "configuration": {
+      "judge_provider": "mock",
+      "judge_model": "gpt-4o",
+      "reverse_order": true
+    },
+    "case_count": 1,
+    "successful_cases": 1,
+    "failed_cases": 0,
+    "per_case_verdicts": [
+      {
+        "case_id": "c1",
+        "status": "success",
+        "display_position_a": "model_b",
+        "display_position_b": "model_a",
+        "display_candidates": [
+          {
+            "candidate_id": "model_b",
+            "actual_candidate": "out_b",
+            "display_position": "A"
+          },
+          {
+            "candidate_id": "model_a",
+            "actual_candidate": "out_a",
+            "display_position": "B"
+          }
+        ],
+        "raw_winner": "A",
+        "actual_winner": "model_b",
+        "score_a_actual": 8.0,
+        "score_b_actual": 8.0,
+        "confidence": 0.9,
+        "rationale": "mock",
+        "latency_ms": 50.0,
+        "tokens": {
+          "input": 10,
+          "output": 20,
+          "total": 30
+        }
+      }
+    ],
+    "aggregate_metrics": {
+      "model_a_wins": 0,
+      "model_b_wins": 1,
+      "ties": 0,
+      "model_a_win_rate": 0.0,
+      "model_b_win_rate": 1.0,
+      "tie_rate": 0.0,
+      "mean_score_a": 8.0,
+      "mean_score_b": 8.0,
+      "mean_confidence": 0.9,
+      "failed_evaluations": 0
+    },
+    "token_usage": {
+      "input_tokens": 10,
+      "output_tokens": 20,
+      "total_tokens": 30
+    },
+    "latency": {
+      "total_ms": 50.0,
+      "mean_ms": 50.0
+    }
+  },
+  "bias_metrics": {
+    "total_pairs": 1,
+    "flip_count": 1,
+    "flip_rate": 1.0,
+    "agreement_rate": 0.0,
+    "pairs_details": [
+      {
+        "case_id": "c1",
+        "normal_order_winner": "model_a",
+        "reversed_order_winner": "model_b",
+        "actual_candidate_winner": "TIE",
+        "is_flip": true
+      }
+    ]
+  }
+}
