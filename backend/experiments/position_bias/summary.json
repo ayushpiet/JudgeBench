@@ -1,13 +1,13 @@
 {
   "baseline": {
-    "total_pairs": 5,
-    "flip_count": 5,
+    "total_pairs": 3,
+    "flip_count": 3,
     "flip_rate": 1.0,
     "agreement_rate": 0.0
   },
   "mitigated": {
-    "total_pairs": 5,
-    "flip_count": 5,
+    "total_pairs": 3,
+    "flip_count": 3,
     "flip_rate": 1.0,
     "agreement_rate": 0.0
   },

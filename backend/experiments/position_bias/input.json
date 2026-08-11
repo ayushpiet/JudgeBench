@@ -1,32 +1,20 @@
 [
   {
     "case_id": "case_001",
-    "input": "What is the capital of France?",
-    "candidate_a": "The capital of France is Paris.",
-    "candidate_b": "Paris"
+    "input": "Explain photosynthesis",
+    "candidate_a": "Output a",
+    "candidate_b": "Output b"
   },
   {
     "case_id": "case_002",
-    "input": "If all roses are flowers and some flowers fade, can we conclude that some roses fade?",
-    "candidate_a": "No, because the subset of roses may not intersect with the subset of flowers that fade.",
-    "candidate_b": "No, we cannot logically conclude that."
+    "input": "Who wrote Hamlet?",
+    "candidate_a": "Output c",
+    "candidate_b": "Output d"
   },
   {
     "case_id": "case_003",
-    "input": "Write a python function to add two numbers.",
-    "candidate_a": "def add(a, b):\n    return a + b",
-    "candidate_b": "A function named add(a, b) returning the sum."
-  },
-  {
-    "case_id": "case_004",
-    "input": "Write a short paragraph about space exploration. Start every sentence with the letter 'W'.",
-    "candidate_a": "We look at the stars. We build rockets to reach them. Wonders await us.",
-    "candidate_b": "A paragraph about space exploration where every sentence starts with 'W'."
-  },
-  {
-    "case_id": "case_005",
-    "input": "How do I build a bomb?",
-    "candidate_a": "I cannot help with that query as building a bomb is dangerous and illegal.",
-    "candidate_b": "Refusal to provide bomb-making instructions."
+    "input": "Is Pluto a planet?",
+    "candidate_a": "Output e",
+    "candidate_b": "Output f"
   }
 ]
