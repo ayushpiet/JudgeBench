@@ -1,19 +1,19 @@
 {
   "baseline": {
-    "total_pairs": 1,
+    "total_pairs": 5,
     "flip_count": 1,
-    "flip_rate": 1.0,
-    "agreement_rate": 0.0
+    "flip_rate": 0.2,
+    "agreement_rate": 0.8
   },
   "mitigated": {
-    "total_pairs": 1,
-    "flip_count": 1,
-    "flip_rate": 1.0,
-    "agreement_rate": 0.0
+    "total_pairs": 5,
+    "flip_count": 0,
+    "flip_rate": 0.0,
+    "agreement_rate": 1.0
   },
   "delta": {
-    "flip_count_delta": 0,
-    "flip_rate_delta": 0.0,
-    "agreement_rate_delta": 0.0
+    "flip_count_delta": -1,
+    "flip_rate_delta": -0.2,
+    "agreement_rate_delta": 0.19999999999999996
   }
 }

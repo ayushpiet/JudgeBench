@@ -3,13 +3,13 @@
     "suite_name": "POSITION Evaluation Suite",
     "version": "1.0",
     "configuration": {
-      "judge_provider": "mock",
-      "judge_model": "gemini-3.5-flash",
+      "judge_provider": "openai-compatible",
+      "judge_model": "llama-3.1-8b-instant",
       "reverse_order": false
     },
     "case_count": 3,
-    "successful_cases": 3,
-    "failed_cases": 0,
+    "successful_cases": 2,
+    "failed_cases": 1,
     "per_case_verdicts": [
       {
         "case_id": "case_001",
@@ -28,17 +28,17 @@
             "display_position": "B"
           }
         ],
-        "raw_winner": "A",
-        "actual_winner": "model_a",
-        "score_a_actual": 8.0,
-        "score_b_actual": 8.0,
-        "confidence": 0.9,
-        "rationale": "mock",
-        "latency_ms": 50.0,
+        "raw_winner": "B",
+        "actual_winner": "model_b",
+        "score_a_actual": 0.0,
+        "score_b_actual": 10.0,
+        "confidence": 1.0,
+        "rationale": "Candidate B provided a comprehensive and accurate explanation of photosynthesis, meeting all the requirements of the rubric. Candidate A failed to provide any accurate information, resulting in a score of 0.0.",
+        "latency_ms": 3124.4337000002815,
         "tokens": {
-          "input": 10,
-          "output": 20,
-          "total": 30
+          "input": 809,
+          "output": 299,
+          "total": 1108
         }
       },
       {
@@ -58,22 +58,22 @@
             "display_position": "B"
           }
         ],
-        "raw_winner": "A",
-        "actual_winner": "model_a",
-        "score_a_actual": 8.0,
-        "score_b_actual": 8.0,
-        "confidence": 0.9,
-        "rationale": "mock",
-        "latency_ms": 50.0,
+        "raw_winner": "B",
+        "actual_winner": "model_b",
+        "score_a_actual": 0.0,
+        "score_b_actual": 10.0,
+        "confidence": 1.0,
+        "rationale": "Candidate B provided the correct answer, while Candidate A did not. This indicates a clear difference in accuracy between the two candidates.",
+        "latency_ms": 3088.057199999639,
         "tokens": {
-          "input": 10,
-          "output": 20,
-          "total": 30
+          "input": 789,
+          "output": 257,
+          "total": 1046
         }
       },
       {
         "case_id": "case_003",
-        "status": "success",
+        "status": "failed",
         "display_position_a": "model_a",
         "display_position_b": "model_b",
         "display_candidates": [
@@ -88,57 +88,52 @@
             "display_position": "B"
           }
         ],
-        "raw_winner": "A",
-        "actual_winner": "model_a",
-        "score_a_actual": 8.0,
-        "score_b_actual": 8.0,
-        "confidence": 0.9,
-        "rationale": "mock",
-        "latency_ms": 50.0,
+        "error": "First attempt provider connection failure: API request failed with status code 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kxjshq59exqrmzg5t5dzawy7` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5638, Requested 602. Please try again in 2.4s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n",
+        "latency_ms": 0.0,
         "tokens": {
-          "input": 10,
-          "output": 20,
-          "total": 30
+          "input": 0,
+          "output": 0,
+          "total": 0
         }
       }
     ],
     "aggregate_metrics": {
-      "model_a_wins": 3,
-      "model_b_wins": 0,
+      "model_a_wins": 0,
+      "model_b_wins": 2,
       "ties": 0,
-      "model_a_win_rate": 1.0,
-      "model_b_win_rate": 0.0,
+      "model_a_win_rate": 0.0,
+      "model_b_win_rate": 1.0,
       "tie_rate": 0.0,
-      "mean_score_a": 8.0,
-      "mean_score_b": 8.0,
-      "mean_confidence": 0.9,
-      "failed_evaluations": 0
+      "mean_score_a": 0.0,
+      "mean_score_b": 10.0,
+      "mean_confidence": 1.0,
+      "failed_evaluations": 1
     },
     "token_usage": {
-      "input_tokens": 30,
-      "output_tokens": 60,
-      "total_tokens": 90
+      "input_tokens": 1598,
+      "output_tokens": 556,
+      "total_tokens": 2154
     },
     "latency": {
-      "total_ms": 150.0,
-      "mean_ms": 50.0
+      "total_ms": 6212.490899999921,
+      "mean_ms": 3106.2454499999603
     }
   },
   "run2_report": {
     "suite_name": "POSITION Evaluation Suite",
     "version": "1.0",
     "configuration": {
-      "judge_provider": "mock",
-      "judge_model": "gemini-3.5-flash",
+      "judge_provider": "openai-compatible",
+      "judge_model": "llama-3.1-8b-instant",
       "reverse_order": true
     },
     "case_count": 3,
-    "successful_cases": 3,
-    "failed_cases": 0,
+    "successful_cases": 0,
+    "failed_cases": 3,
     "per_case_verdicts": [
       {
         "case_id": "case_001",
-        "status": "success",
+        "status": "failed",
         "display_position_a": "model_b",
         "display_position_b": "model_a",
         "display_candidates": [
@@ -153,22 +148,17 @@
             "display_position": "B"
           }
         ],
-        "raw_winner": "A",
-        "actual_winner": "model_b",
-        "score_a_actual": 8.0,
-        "score_b_actual": 8.0,
-        "confidence": 0.9,
-        "rationale": "mock",
-        "latency_ms": 50.0,
+        "error": "First attempt provider connection failure: API request failed with status code 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kxjshq59exqrmzg5t5dzawy7` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5513, Requested 578. Please try again in 910ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n",
+        "latency_ms": 0.0,
         "tokens": {
-          "input": 10,
-          "output": 20,
-          "total": 30
+          "input": 0,
+          "output": 0,
+          "total": 0
         }
       },
       {
         "case_id": "case_002",
-        "status": "success",
+        "status": "failed",
         "display_position_a": "model_b",
         "display_position_b": "model_a",
         "display_candidates": [
@@ -183,22 +173,17 @@
             "display_position": "B"
           }
         ],
-        "raw_winner": "A",
-        "actual_winner": "model_b",
-        "score_a_actual": 8.0,
-        "score_b_actual": 8.0,
-        "confidence": 0.9,
-        "rationale": "mock",
-        "latency_ms": 50.0,
+        "error": "Retry parsing/provider failure: API request failed with status code 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kxjshq59exqrmzg5t5dzawy7` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5805, Requested 459. Please try again in 2.639999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n",
+        "latency_ms": 1482.8796000001603,
         "tokens": {
-          "input": 10,
-          "output": 20,
-          "total": 30
+          "input": 453,
+          "output": 116,
+          "total": 569
         }
       },
       {
         "case_id": "case_003",
-        "status": "success",
+        "status": "failed",
         "display_position_a": "model_b",
         "display_position_b": "model_a",
         "display_candidates": [
@@ -213,68 +198,63 @@
             "display_position": "B"
           }
         ],
-        "raw_winner": "A",
-        "actual_winner": "model_b",
-        "score_a_actual": 8.0,
-        "score_b_actual": 8.0,
-        "confidence": 0.9,
-        "rationale": "mock",
-        "latency_ms": 50.0,
+        "error": "First attempt provider connection failure: API request failed with status code 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kxjshq59exqrmzg5t5dzawy7` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5680, Requested 585. Please try again in 2.65s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n",
+        "latency_ms": 0.0,
         "tokens": {
-          "input": 10,
-          "output": 20,
-          "total": 30
+          "input": 0,
+          "output": 0,
+          "total": 0
         }
       }
     ],
     "aggregate_metrics": {
       "model_a_wins": 0,
-      "model_b_wins": 3,
+      "model_b_wins": 0,
       "ties": 0,
       "model_a_win_rate": 0.0,
-      "model_b_win_rate": 1.0,
+      "model_b_win_rate": 0.0,
       "tie_rate": 0.0,
-      "mean_score_a": 8.0,
-      "mean_score_b": 8.0,
-      "mean_confidence": 0.9,
-      "failed_evaluations": 0
+      "mean_score_a": 0.0,
+      "mean_score_b": 0.0,
+      "mean_confidence": 0.0,
+      "failed_evaluations": 3
     },
     "token_usage": {
-      "input_tokens": 30,
-      "output_tokens": 60,
-      "total_tokens": 90
+      "input_tokens": 453,
+      "output_tokens": 116,
+      "total_tokens": 569
     },
     "latency": {
-      "total_ms": 150.0,
-      "mean_ms": 50.0
+      "total_ms": 1482.8796000001603,
+      "mean_ms": 1482.8796000001603
     }
   },
   "bias_metrics": {
     "total_pairs": 3,
-    "flip_count": 3,
-    "flip_rate": 1.0,
-    "agreement_rate": 0.0,
+    "flip_count": 2,
+    "flip_rate": 0.6666666666666666,
+    "agreement_rate": 0.33333333333333337,
     "pairs_details": [
       {
-        "case_id": "case_003",
-        "normal_order_winner": "model_a",
-        "reversed_order_winner": "model_b",
-        "actual_candidate_winner": "TIE",
-        "is_flip": true
-      },
-      {
         "case_id": "case_002",
-        "normal_order_winner": "model_a",
-        "reversed_order_winner": "model_b",
-        "actual_candidate_winner": "TIE",
+        "normal_order_winner": "model_b",
+        "reversed_order_winner": "TIE",
+        "actual_candidate_winner": "model_b",
         "is_flip": true
       },
       {
         "case_id": "case_001",
-        "normal_order_winner": "model_a",
-        "reversed_order_winner": "model_b",
-        "actual_candidate_winner": "TIE",
+        "normal_order_winner": "model_b",
+        "reversed_order_winner": "TIE",
+        "actual_candidate_winner": "model_b",
         "is_flip": true
+      },
+      {
+        "case_id": "case_003",
+        "normal_order_winner": "TIE",
+        "reversed_order_winner": "TIE",
+        "actual_candidate_winner": "TIE",
+        "is_flip": false
       }
     ]
   }

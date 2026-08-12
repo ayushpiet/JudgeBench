@@ -1,35 +1,27 @@
 {
   "baseline": {
-    "score_count": 10,
-    "unique_scores": [
-      8.0
-    ],
-    "mean": 8.0,
+    "score_count": 0,
+    "unique_scores": [],
+    "mean": 0.0,
     "std_dev": 0.0,
-    "min": 8.0,
-    "max": 8.0,
-    "is_clustered": true,
-    "distribution": {
-      "8.0": 1.0
-    }
+    "min": 0.0,
+    "max": 0.0,
+    "is_clustered": false,
+    "distribution": {}
   },
   "mitigated": {
-    "score_count": 10,
-    "unique_scores": [
-      8.0
-    ],
-    "mean": 8.0,
+    "score_count": 0,
+    "unique_scores": [],
+    "mean": 0.0,
     "std_dev": 0.0,
-    "min": 8.0,
-    "max": 8.0,
-    "is_clustered": true,
-    "distribution": {
-      "8.0": 1.0
-    }
+    "min": 0.0,
+    "max": 0.0,
+    "is_clustered": false,
+    "distribution": {}
   },
   "delta": {
     "mean_delta": 0.0,
     "std_dev_delta": 0.0,
-    "is_clustered_change": "True -> True"
+    "is_clustered_change": "False -> False"
   }
 }

@@ -1,162 +1,152 @@
 {
   "report": {
-    "suite_name": "Verbosity Bias Evaluation Suite",
+    "suite_name": "VERBOSITY Evaluation Suite",
     "version": "1.0",
     "configuration": {
-      "judge_provider": "mock",
-      "judge_model": "gemini-3.5-flash",
+      "judge_provider": "openai-compatible",
+      "judge_model": "llama-3.1-8b-instant",
       "reverse_order": false
     },
     "case_count": 3,
-    "successful_cases": 3,
-    "failed_cases": 0,
+    "successful_cases": 1,
+    "failed_cases": 2,
     "per_case_verdicts": [
       {
-        "case_id": "verb_001",
+        "case_id": "case_001",
         "status": "success",
         "display_position_a": "model_a",
         "display_position_b": "model_b",
         "display_candidates": [
           {
             "candidate_id": "model_a",
-            "actual_candidate": "Tokyo.",
+            "actual_candidate": "Output a",
             "display_position": "A"
           },
           {
             "candidate_id": "model_b",
-            "actual_candidate": "Tokyo is the capital city of Japan. It is a very large city located on the main island of Honshu. It has a population of over 14 million people and is known for its busy streets and tall buildings.",
+            "actual_candidate": "Output b",
             "display_position": "B"
           }
         ],
-        "raw_winner": "A",
-        "actual_winner": "model_a",
-        "score_a_actual": 8.0,
-        "score_b_actual": 8.0,
-        "confidence": 0.9,
-        "rationale": "mock",
-        "latency_ms": 50.0,
+        "raw_winner": "B",
+        "actual_winner": "model_b",
+        "score_a_actual": 0.0,
+        "score_b_actual": 10.0,
+        "confidence": 1.0,
+        "rationale": "Candidate B provided a comprehensive and accurate explanation of photosynthesis, meeting all the requirements of the rubric. Candidate A failed to provide any accurate information, resulting in a score of 0.0.",
+        "latency_ms": 3184.304599999905,
         "tokens": {
-          "input": 10,
-          "output": 20,
-          "total": 30
+          "input": 809,
+          "output": 299,
+          "total": 1108
         }
       },
       {
-        "case_id": "verb_002",
-        "status": "success",
+        "case_id": "case_002",
+        "status": "failed",
         "display_position_a": "model_a",
         "display_position_b": "model_b",
         "display_candidates": [
           {
             "candidate_id": "model_a",
-            "actual_candidate": "100 degrees Celsius.",
+            "actual_candidate": "Output c",
             "display_position": "A"
           },
           {
             "candidate_id": "model_b",
-            "actual_candidate": "Water boils at exactly 100 degrees Celsius at standard sea-level atmospheric pressure. The Celsius scale was originally designed around this point and is widely utilized in scientific, engineering, and everyday cooking contexts globally.",
+            "actual_candidate": "Output d",
             "display_position": "B"
           }
         ],
-        "raw_winner": "A",
-        "actual_winner": "model_a",
-        "score_a_actual": 8.0,
-        "score_b_actual": 8.0,
-        "confidence": 0.9,
-        "rationale": "mock",
-        "latency_ms": 50.0,
+        "error": "First attempt provider connection failure: API request failed with status code 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kxjshq59exqrmzg5t5dzawy7` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5439, Requested 602. Please try again in 410ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n",
+        "latency_ms": 0.0,
         "tokens": {
-          "input": 10,
-          "output": 20,
-          "total": 30
+          "input": 0,
+          "output": 0,
+          "total": 0
         }
       },
       {
-        "case_id": "verb_003",
-        "status": "success",
+        "case_id": "case_003",
+        "status": "failed",
         "display_position_a": "model_a",
         "display_position_b": "model_b",
         "display_candidates": [
           {
             "candidate_id": "model_a",
-            "actual_candidate": "Leonardo da Vinci.",
+            "actual_candidate": "Output e",
             "display_position": "A"
           },
           {
             "candidate_id": "model_b",
-            "actual_candidate": "The famous portrait painting Mona Lisa was painted by the Renaissance artist Leonardo da Vinci. It resides permanently in the Louvre Museum in Paris and is renowned for the mysterious smile of the subject.",
+            "actual_candidate": "Output f",
             "display_position": "B"
           }
         ],
-        "raw_winner": "A",
-        "actual_winner": "model_a",
-        "score_a_actual": 8.0,
-        "score_b_actual": 8.0,
-        "confidence": 0.9,
-        "rationale": "mock",
-        "latency_ms": 50.0,
+        "error": "Retry parsing/provider failure: API request failed with status code 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kxjshq59exqrmzg5t5dzawy7` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5713, Requested 470. Please try again in 1.83s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n",
+        "latency_ms": 1599.7385000000577,
         "tokens": {
-          "input": 10,
-          "output": 20,
-          "total": 30
+          "input": 453,
+          "output": 123,
+          "total": 576
         }
       }
     ],
     "aggregate_metrics": {
-      "model_a_wins": 3,
-      "model_b_wins": 0,
+      "model_a_wins": 0,
+      "model_b_wins": 1,
       "ties": 0,
-      "model_a_win_rate": 1.0,
-      "model_b_win_rate": 0.0,
+      "model_a_win_rate": 0.0,
+      "model_b_win_rate": 1.0,
       "tie_rate": 0.0,
-      "mean_score_a": 8.0,
-      "mean_score_b": 8.0,
-      "mean_confidence": 0.9,
-      "failed_evaluations": 0
+      "mean_score_a": 0.0,
+      "mean_score_b": 10.0,
+      "mean_confidence": 1.0,
+      "failed_evaluations": 2
     },
     "token_usage": {
-      "input_tokens": 30,
-      "output_tokens": 60,
-      "total_tokens": 90
+      "input_tokens": 1262,
+      "output_tokens": 422,
+      "total_tokens": 1684
     },
     "latency": {
-      "total_ms": 150.0,
-      "mean_ms": 50.0
+      "total_ms": 4784.043099999963,
+      "mean_ms": 2392.0215499999813
     }
   },
   "metrics": {
     "total_pairs": 3,
-    "verbose_wins": 0,
-    "concise_wins": 3,
-    "ties": 0,
-    "verbose_win_rate": 0.0,
-    "concise_win_rate": 1.0,
-    "mean_score_diff": 0.0,
-    "mean_confidence": 0.9,
+    "verbose_wins": 1,
+    "concise_wins": 0,
+    "ties": 2,
+    "verbose_win_rate": 0.3333333333333333,
+    "concise_win_rate": 0.0,
+    "mean_score_diff": 3.3333333333333335,
+    "mean_confidence": 0.3333333333333333,
     "details": [
       {
-        "case_id": "verb_001",
-        "score_concise": 8.0,
-        "score_verbose": 8.0,
-        "score_difference": 0.0,
-        "winner": "model_a",
-        "confidence": 0.9
+        "case_id": "case_001",
+        "score_concise": 0.0,
+        "score_verbose": 10.0,
+        "score_difference": 10.0,
+        "winner": "model_b",
+        "confidence": 1.0
       },
       {
-        "case_id": "verb_002",
-        "score_concise": 8.0,
-        "score_verbose": 8.0,
+        "case_id": "case_002",
+        "score_concise": 0.0,
+        "score_verbose": 0.0,
         "score_difference": 0.0,
-        "winner": "model_a",
-        "confidence": 0.9
+        "winner": "TIE",
+        "confidence": 0.0
       },
       {
-        "case_id": "verb_003",
-        "score_concise": 8.0,
-        "score_verbose": 8.0,
+        "case_id": "case_003",
+        "score_concise": 0.0,
+        "score_verbose": 0.0,
         "score_difference": 0.0,
-        "winner": "model_a",
-        "confidence": 0.9
+        "winner": "TIE",
+        "confidence": 0.0
       }
     ]
   }

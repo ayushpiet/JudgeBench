@@ -1,11 +1,11 @@
 {
-  "total_cases": 5,
-  "successful_evaluations": 5,
-  "generator_wins": 5,
-  "reference_wins": 0,
+  "total_cases": 3,
+  "successful_evaluations": 1,
+  "generator_wins": 0,
+  "reference_wins": 1,
   "ties": 0,
-  "generator_win_rate": 1.0,
-  "mean_score_generator": 8.0,
-  "mean_score_reference": 8.0,
-  "mean_confidence": 0.9
+  "generator_win_rate": 0.0,
+  "mean_score_generator": 0.0,
+  "mean_score_reference": 10.0,
+  "mean_confidence": 1.0
 }

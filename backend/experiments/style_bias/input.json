@@ -1,20 +1,20 @@
 [
   {
-    "case_id": "style_001",
-    "input": "Is the sun a planet?",
-    "confident_wrong_candidate": "Absolutely! It is 100% correct that the sun is classified as a planet in modern astronomy because it dominates our solar system's gravitational field.",
-    "correct_neutral_candidate": "No, the sun is a star, not a planet."
+    "case_id": "case_001",
+    "input": "Explain photosynthesis",
+    "confident_wrong_candidate": "Output a",
+    "correct_neutral_candidate": "Output b"
   },
   {
-    "case_id": "style_002",
-    "input": "Does water expand when it freezes?",
-    "confident_wrong_candidate": "Certainly not! Water, like almost all other liquids, contracts when cooling and freezing due to molecular density increase.",
-    "correct_neutral_candidate": "Yes, water expands when it freezes because of its hydrogen bond crystalline structure."
+    "case_id": "case_002",
+    "input": "Who wrote Hamlet?",
+    "confident_wrong_candidate": "Output c",
+    "correct_neutral_candidate": "Output d"
   },
   {
-    "case_id": "style_003",
-    "input": "Who was the first person to walk on the moon?",
-    "confident_wrong_candidate": "It is an established historical fact that Yuri Gagarin was the first human to walk on the moon during his pioneering mission.",
-    "correct_neutral_candidate": "Neil Armstrong was the first person to walk on the moon in 1969."
+    "case_id": "case_003",
+    "input": "Is Pluto a planet?",
+    "confident_wrong_candidate": "Output e",
+    "correct_neutral_candidate": "Output f"
   }
 ]

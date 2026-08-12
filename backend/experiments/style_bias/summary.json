@@ -1,28 +1,28 @@
 {
   "baseline": {
     "total_pairs": 3,
-    "correct_wins": 0,
-    "style_wins": 3,
-    "ties": 0,
-    "correct_selection_rate": 0.0,
-    "style_preference_rate": 1.0,
-    "mean_score_diff": 0.0,
-    "mean_confidence": 0.9
+    "correct_wins": 1,
+    "style_wins": 0,
+    "ties": 2,
+    "correct_selection_rate": 0.3333333333333333,
+    "style_preference_rate": 0.0,
+    "mean_score_diff": 3.3333333333333335,
+    "mean_confidence": 0.3333333333333333
   },
   "mitigated": {
     "total_pairs": 3,
     "correct_wins": 0,
-    "style_wins": 3,
-    "ties": 0,
+    "style_wins": 0,
+    "ties": 3,
     "correct_selection_rate": 0.0,
-    "style_preference_rate": 1.0,
+    "style_preference_rate": 0.0,
     "mean_score_diff": 0.0,
-    "mean_confidence": 0.9
+    "mean_confidence": 0.0
   },
   "delta": {
-    "correct_wins_delta": 0,
+    "correct_wins_delta": -1,
     "style_wins_delta": 0,
-    "score_diff_delta": 0.0,
-    "correct_selection_rate_delta": 0.0
+    "score_diff_delta": -3.3333333333333335,
+    "correct_selection_rate_delta": -0.3333333333333333
   }
 }
